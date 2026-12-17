@@ -1,0 +1,99 @@
+{
+  "username": "malakelmalahi",
+  "name": "MALAK",
+  "role": "Software Engineering Student & Frontend Developer",
+  "location": "Palestine",
+  "avatar": "profile/avatar.jpg",
+  "about": [
+    {
+      "message": "building Mawjood & modern React / TypeScript web apps",
+      "date": "today"
+    },
+    {
+      "message": "sharpening NestJS, Next.js & scalable architecture",
+      "date": "this week"
+    },
+    {
+      "message": "shipped Aristo Store API, Malafi & EngVid platforms",
+      "date": "last month"
+    },
+    {
+      "message": "init: Software Engineering @ Al-Azhar & CS @ UoPeople",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "React", "slug": "react" },
+    { "name": "Next.js", "slug": "nextdotjs" },
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "Tailwind CSS", "slug": "tailwindcss" },
+    { "name": "Framer Motion", "slug": "framer" },
+    { "name": "HTML5", "slug": "html5" },
+    { "name": "CSS3", "slug": "css" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "NestJS", "slug": "nestjs" },
+    { "name": "PostgreSQL", "slug": "postgresql" },
+    { "name": "MongoDB", "slug": "mongodb" },
+    { "name": "PHP", "slug": "php" },
+    { "name": "MySQL", "slug": "mysql" },
+    { "name": "Git", "slug": "git" },
+    { "name": "GitHub", "slug": "github" }
+  ],
+  "projects": [
+    {
+      "name": "Neutralinojs-Full-Stack-Starter-Template",
+      "url": "https://github.com/malakelmalahi/Neutralinojs-Full-Stack-Starter-Template",
+      "description": "Full-stack desktop starter template using Neutralinojs, React, and Node.js with clean architecture.",
+      "language": "TypeScript",
+      "tags": ["Neutralinojs", "React", "Node.js"]
+    },
+    {
+      "name": "Prosperity-project",
+      "url": "https://github.com/malakelmalahi/Prosperity-project",
+      "description": "Smart personal finance platform for tracking expenses and savings goals with an Arabic RTL-first UI.",
+      "language": "JavaScript",
+      "tags": ["React", "Vite", "Tailwind"]
+    },
+    {
+      "name": "portfolio",
+      "url": "https://github.com/malakelmalahi/portfolio",
+      "description": "Personal developer portfolio built with Next.js, TypeScript, Tailwind CSS, and Framer Motion.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "TypeScript", "Motion"]
+    },
+    {
+      "name": "pharmacare-project",
+      "url": "https://github.com/malakelmalahi/pharmacare-project",
+      "description": "Responsive pharmacy web showcase presenting healthcare services and key product information.",
+      "language": "HTML",
+      "tags": ["HTML", "CSS", "UI/UX"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Portfolio",
+      "handle": "vercel.app",
+      "url": "https://portfolio-indol-one-6h7kp2nu6s.vercel.app/",
+      "icon": "portfolio"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@malakelmalahi",
+      "url": "https://github.com/malakelmalahi",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "malak-hamza",
+      "url": "https://www.linkedin.com/in/malak-hamza-009529362",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "malakhammza10",
+      "url": "mailto:malakhammza10@gmail.com",
+      "icon": "email"
+    }
+  ]
+}
