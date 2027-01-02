@@ -87,7 +87,7 @@
   
     
         <rect class="anim-drop w0" x="64" y="258" width="54" height="14" rx="3" fill="#5A0D12" /><rect class="anim-drop w1" x="64" y="240" width="54" height="14" rx="3" fill="#9A1218" /><rect class="anim-drop w2" x="64" y="222" width="54" height="14" rx="3" fill="#FF5A5E" />
-        <text class="anim-fade w3" x="91" y="210" text-anchor="middle" font-size="16" font-weight="700" fill="#FBF3EC">4</text>
+        <text class="anim-fade w3" x="91" y="210" text-anchor="middle" font-size="16" font-weight="700" fill="#FBF3EC">5</text>
         <text x="91" y="298" text-anchor="middle" font-size="12" fill="#A98F8B">Commits</text>
       
         <rect class="anim-drop w3" x="176" y="258" width="54" height="14" rx="3" fill="#5A0D12" /><rect class="anim-drop w4" x="176" y="240" width="54" height="14" rx="3" fill="#5A0D12" /><rect class="anim-drop w5" x="176" y="222" width="54" height="14" rx="3" fill="#5A0D12" /><rect class="anim-drop w6" x="176" y="204" width="54" height="14" rx="3" fill="#9A1218" /><rect class="anim-drop w7" x="176" y="186" width="54" height="14" rx="3" fill="#9A1218" /><rect class="anim-drop w8" x="176" y="168" width="54" height="14" rx="3" fill="#9A1218" /><rect class="anim-drop w9" x="176" y="150" width="54" height="14" rx="3" fill="#E1141A" /><rect class="anim-drop w10" x="176" y="132" width="54" height="14" rx="3" fill="#E1141A" /><rect class="anim-drop w11" x="176" y="114" width="54" height="14" rx="3" fill="#E1141A" /><rect class="anim-drop w12" x="176" y="96" width="54" height="14" rx="3" fill="#FF5A5E" />
